@@ -28,7 +28,7 @@ const I18N = {
     s1_eyebrow: "Vision & Objectifs",
     s1_title: "Faire d'ODY le réflexe quotidien pour découvrir le meilleur autour de soi",
     s1_lead:
-      "Faire d'ODY la plateforme incontournable pour découvrir les meilleurs restaurants, cafés, bars, activités, promotions et expériences autour de soi.",
+      "Faire d'ODY le réflexe quotidien pour découvrir, partager et vivre les meilleures expériences autour de soi grâce à une communauté engagée.",
     s1_stat1_label: "Utilisateurs inscrits (6 mois)",
     s1_stat2_label: "Commerces partenaires actifs",
     s1_stat3_label: "Coût d'acquisition (CAC)",
@@ -267,7 +267,7 @@ const I18N = {
     s1_eyebrow: "Vision & Goals",
     s1_title: "Make ODY the daily go-to for discovering the best around you",
     s1_lead:
-      "Make ODY the must-have platform for discovering the best restaurants, cafés, bars, activities, deals and experiences around you.",
+      "Make ODY the daily go-to for discovering, sharing and living the best experiences around you — powered by an engaged community.",
     s1_stat1_label: "Registered users (6 mo)",
     s1_stat2_label: "Active partner merchants",
     s1_stat3_label: "Customer acquisition cost (CAC)",
@@ -495,7 +495,7 @@ const I18N = {
     s1_eyebrow: "愿景与目标",
     s1_title: "让 ODY 成为发现身边精彩的每日首选",
     s1_lead:
-      "让 ODY 成为不可或缺的平台，帮助用户发现身边最好的餐厅、咖啡馆、酒吧、活动、优惠与体验。",
+      "让 ODY 成为每日首选：在身边发现、分享并体验最精彩的一切，由充满活力的社群共同驱动。",
     s1_stat1_label: "注册用户（6 个月）",
     s1_stat2_label: "活跃合作商户",
     s1_stat3_label: "获客成本（CAC）",
